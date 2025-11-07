@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "421997468909",
+    "project_id": "tingleapp-38bf0",
+    "storage_bucket": "tingleapp-38bf0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421997468909:android:406a924c645339f0adc0e4",
+        "android_client_info": {
+          "package_name": "com.app.tingle"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDXxv6mnmBLNkKPtAfeL3gmrTDMkIu1YE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
